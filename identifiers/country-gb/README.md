@@ -9,6 +9,7 @@ This folder lists the following divisions of the United Kingdom:
 * Constituencies and regions of the Senedd / Welsh Parliament, including the new 16-constituency boundaries effective May 2026 [ref](https://en.wikipedia.org/wiki/Senedd_constituencies_and_electoral_regions).
 * UK-wide electoral wards [ref](https://en.wikipedia.org/wiki/Wards_and_electoral_divisions_of_the_United_Kingdom).
 * English county electoral divisions [ref](https://en.wikipedia.org/wiki/County_electoral_division).
+* Northern Ireland District Electoral Areas, which elect councillors in NI's 11 councils [ref](https://en.wikipedia.org/wiki/District_electoral_area).
 
 NI Assembly constituencies share boundaries with NI Westminster constituencies post the 2023 OSNI review and so reuse the corresponding `ed:` identifiers.
 
@@ -25,8 +26,9 @@ NI Assembly constituencies share boundaries with NI Westminster constituencies p
 | `senr` | `country:gb/part:wls/senr:<slug>` | Senedd electoral regions (abolished from May 2026). |
 | `ward` | `country:gb/part:.../ward:<gss>` | Electoral wards UK-wide. |
 | `ced` | `country:gb/part:eng/ced:<gss>` | English county electoral divisions. |
+| `dea` | `country:gb/part:nir/dea:<gss>` | Northern Ireland District Electoral Areas (2014 set, 80 areas). |
 
-Wards and county electoral divisions key on the canonical [GSS code](https://en.wikipedia.org/wiki/ONS_coding_system) instead of a name slug because UK ward names are not nationally unique (e.g. there are 21 wards named "Castle"). Constituencies and regions, by contrast, have unique names within each type.
+Wards, county electoral divisions and District Electoral Areas key on the canonical [GSS code](https://en.wikipedia.org/wiki/ONS_coding_system) instead of a name slug because UK ward names are not nationally unique (e.g. there are 21 wards named "Castle"). Constituencies and regions, by contrast, have unique names within each type.
 
 The `senc` and `senr` prefixes follow the body's current name (Senedd / Welsh Parliament, post-2020) and match the modern ONS column codes (`senc22cd`, `senr22cd`). The earlier (never-merged) `country-uk` script and the stalled migration in #186 used `nawc` / `nawr` from when the body was the National Assembly for Wales.
 
@@ -40,6 +42,8 @@ The hierarchy used here (`country:gb/part:<nation>/<type>:<slug>`) matches the c
 
 * Westminster, Scottish Parliament, Senedd, ward, and CED boundaries: ONS [Open Geography Portal](https://geoportal.statistics.gov.uk/) -- Open Government Licence v3.0.
 * Senedd post-May-2026 constituencies: [DataMapWales](https://datamap.gov.wales/layers/geonode:senedd_final_2026) (Welsh Government, OGL v3.0). The 16 constituencies use placeholder GSS codes of the form `W92000001`-`W92000016` until ONS publishes canonical codes; if those change, the rows in this folder will need a `sameAs` plus a refreshed `gss_code`.
+
+* Northern Ireland District Electoral Areas: names and `N10` GSS codes from the NISRA Ward2014 to DEA2014 to LGD2014 lookup ([NISRA Geography](https://www.nisra.gov.uk/support/geography/geography-lookups)). Each DEA is a whole group of 2014 wards.
 
 ## Updates
 

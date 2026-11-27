@@ -1,0 +1,81 @@
+id,name,sameAs,sameAsNote,validThrough,validFrom,gss_code
+ocd-division/country:gb/part:nir/dea:n10000101,Airport,,,,,N10000101
+ocd-division/country:gb/part:nir/dea:n10000102,Antrim,,,,,N10000102
+ocd-division/country:gb/part:nir/dea:n10000103,Ballyclare,,,,,N10000103
+ocd-division/country:gb/part:nir/dea:n10000104,Dunsilly,,,,,N10000104
+ocd-division/country:gb/part:nir/dea:n10000105,Glengormley Urban,,,,,N10000105
+ocd-division/country:gb/part:nir/dea:n10000106,Macedon,,,,,N10000106
+ocd-division/country:gb/part:nir/dea:n10000107,Three Mile Water,,,,,N10000107
+ocd-division/country:gb/part:nir/dea:n10000201,Armagh,,,,,N10000201
+ocd-division/country:gb/part:nir/dea:n10000202,Banbridge,,,,,N10000202
+ocd-division/country:gb/part:nir/dea:n10000203,Craigavon,,,,,N10000203
+ocd-division/country:gb/part:nir/dea:n10000204,Cusher,,,,,N10000204
+ocd-division/country:gb/part:nir/dea:n10000205,Lagan River,,,,,N10000205
+ocd-division/country:gb/part:nir/dea:n10000206,Lurgan,,,,,N10000206
+ocd-division/country:gb/part:nir/dea:n10000207,Portadown,,,,,N10000207
+ocd-division/country:gb/part:nir/dea:n10000301,Balmoral,,,,,N10000301
+ocd-division/country:gb/part:nir/dea:n10000302,Black Mountain,,,,,N10000302
+ocd-division/country:gb/part:nir/dea:n10000303,Botanic,,,,,N10000303
+ocd-division/country:gb/part:nir/dea:n10000304,Castle,,,,,N10000304
+ocd-division/country:gb/part:nir/dea:n10000305,Collin,,,,,N10000305
+ocd-division/country:gb/part:nir/dea:n10000306,Court,,,,,N10000306
+ocd-division/country:gb/part:nir/dea:n10000307,Lisnasharragh,,,,,N10000307
+ocd-division/country:gb/part:nir/dea:n10000308,Oldpark,,,,,N10000308
+ocd-division/country:gb/part:nir/dea:n10000309,Ormiston,,,,,N10000309
+ocd-division/country:gb/part:nir/dea:n10000310,Titanic,,,,,N10000310
+ocd-division/country:gb/part:nir/dea:n10000401,Ballymoney,,,,,N10000401
+ocd-division/country:gb/part:nir/dea:n10000402,Bann,,,,,N10000402
+ocd-division/country:gb/part:nir/dea:n10000403,Benbradagh,,,,,N10000403
+ocd-division/country:gb/part:nir/dea:n10000404,Causeway,,,,,N10000404
+ocd-division/country:gb/part:nir/dea:n10000405,Coleraine,,,,,N10000405
+ocd-division/country:gb/part:nir/dea:n10000406,Limavady,,,,,N10000406
+ocd-division/country:gb/part:nir/dea:n10000407,The Glens,,,,,N10000407
+ocd-division/country:gb/part:nir/dea:n10000501,Ballyarnett,,,,,N10000501
+ocd-division/country:gb/part:nir/dea:n10000502,Derg,,,,,N10000502
+ocd-division/country:gb/part:nir/dea:n10000503,Faughan,,,,,N10000503
+ocd-division/country:gb/part:nir/dea:n10000504,Foyleside,,,,,N10000504
+ocd-division/country:gb/part:nir/dea:n10000505,Sperrin,,,,,N10000505
+ocd-division/country:gb/part:nir/dea:n10000506,The Moor,,,,,N10000506
+ocd-division/country:gb/part:nir/dea:n10000507,Waterside,,,,,N10000507
+ocd-division/country:gb/part:nir/dea:n10000601,Enniskillen,,,,,N10000601
+ocd-division/country:gb/part:nir/dea:n10000602,Erne East,,,,,N10000602
+ocd-division/country:gb/part:nir/dea:n10000603,Erne North,,,,,N10000603
+ocd-division/country:gb/part:nir/dea:n10000604,Erne West,,,,,N10000604
+ocd-division/country:gb/part:nir/dea:n10000605,Mid Tyrone,,,,,N10000605
+ocd-division/country:gb/part:nir/dea:n10000606,Omagh,,,,,N10000606
+ocd-division/country:gb/part:nir/dea:n10000607,West Tyrone,,,,,N10000607
+ocd-division/country:gb/part:nir/dea:n10000701,Castlereagh East,,,,,N10000701
+ocd-division/country:gb/part:nir/dea:n10000702,Castlereagh South,,,,,N10000702
+ocd-division/country:gb/part:nir/dea:n10000703,Downshire East,,,,,N10000703
+ocd-division/country:gb/part:nir/dea:n10000704,Downshire West,,,,,N10000704
+ocd-division/country:gb/part:nir/dea:n10000705,Killultagh,,,,,N10000705
+ocd-division/country:gb/part:nir/dea:n10000706,Lisburn North,,,,,N10000706
+ocd-division/country:gb/part:nir/dea:n10000707,Lisburn South,,,,,N10000707
+ocd-division/country:gb/part:nir/dea:n10000801,Ballymena,,,,,N10000801
+ocd-division/country:gb/part:nir/dea:n10000802,Bannside,,,,,N10000802
+ocd-division/country:gb/part:nir/dea:n10000803,Braid,,,,,N10000803
+ocd-division/country:gb/part:nir/dea:n10000804,Carrick Castle,,,,,N10000804
+ocd-division/country:gb/part:nir/dea:n10000805,Coast Road,,,,,N10000805
+ocd-division/country:gb/part:nir/dea:n10000806,Knockagh,,,,,N10000806
+ocd-division/country:gb/part:nir/dea:n10000807,Larne Lough,,,,,N10000807
+ocd-division/country:gb/part:nir/dea:n10000901,Carntogher,,,,,N10000901
+ocd-division/country:gb/part:nir/dea:n10000902,Clogher Valley,,,,,N10000902
+ocd-division/country:gb/part:nir/dea:n10000903,Cookstown,,,,,N10000903
+ocd-division/country:gb/part:nir/dea:n10000904,Dungannon,,,,,N10000904
+ocd-division/country:gb/part:nir/dea:n10000905,Magherafelt,,,,,N10000905
+ocd-division/country:gb/part:nir/dea:n10000906,Moyola,,,,,N10000906
+ocd-division/country:gb/part:nir/dea:n10000907,Torrent,,,,,N10000907
+ocd-division/country:gb/part:nir/dea:n10001001,Crotlieve,,,,,N10001001
+ocd-division/country:gb/part:nir/dea:n10001002,Downpatrick,,,,,N10001002
+ocd-division/country:gb/part:nir/dea:n10001003,Newry,,,,,N10001003
+ocd-division/country:gb/part:nir/dea:n10001004,Rowallane,,,,,N10001004
+ocd-division/country:gb/part:nir/dea:n10001005,Slieve Croob,,,,,N10001005
+ocd-division/country:gb/part:nir/dea:n10001006,Slieve Gullion,,,,,N10001006
+ocd-division/country:gb/part:nir/dea:n10001007,The Mournes,,,,,N10001007
+ocd-division/country:gb/part:nir/dea:n10001101,Ards Peninsula,,,,,N10001101
+ocd-division/country:gb/part:nir/dea:n10001102,Bangor Central,,,,,N10001102
+ocd-division/country:gb/part:nir/dea:n10001103,Bangor East and Donaghadee,,,,,N10001103
+ocd-division/country:gb/part:nir/dea:n10001104,Bangor West,,,,,N10001104
+ocd-division/country:gb/part:nir/dea:n10001105,Comber,,,,,N10001105
+ocd-division/country:gb/part:nir/dea:n10001106,Holywood and Clandeboye,,,,,N10001106
+ocd-division/country:gb/part:nir/dea:n10001107,Newtownards,,,,,N10001107
