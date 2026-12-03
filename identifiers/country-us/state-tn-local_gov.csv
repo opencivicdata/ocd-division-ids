@@ -827,3 +827,6 @@ ocd-division/country:us/state:tn/county:wilson/council_district:6,Wilson County 
 ocd-division/country:us/state:tn/county:wilson/council_district:7,Wilson County Commission District 7
 ocd-division/country:us/state:tn/county:wilson/council_district:8,Wilson County Commission District 8
 ocd-division/country:us/state:tn/county:wilson/council_district:9,Wilson County Commission District 9
+ocd-division/country:us/state:tn/supreme_court:eastern,Tennessee Supreme Court Eastern Division
+ocd-division/country:us/state:tn/supreme_court:middle,Tennessee Supreme Court Middle Division
+ocd-division/country:us/state:tn/supreme_court:western,Tennessee Supreme Court Western Division
